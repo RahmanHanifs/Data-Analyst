@@ -9,7 +9,7 @@ Pembersihan dataset Netflix Movies and TV Shows menggunakan Python dan Pandas di
 - Mengubah `date_added` ke format `datetime` (`NaT` untuk nilai kosong)
 - Memisahkan kolom `duration` menjadi `duration_value` (`Int64`) dan `duration_unit` (`min` / `Season`)
 - Menyimpan hasil bersih ke `cleaned_netflix_titles.csv`
-
+https://roadmap.sh/projects/cleaning-netflix-dataset
 ## Instalasi
 
 ```bash
