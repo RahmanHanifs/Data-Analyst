@@ -1,6 +1,7 @@
 # Fake Jobs Web Scraper
 
 Simple Python script to scrape job listings from [Real Python Fake Jobs](https://realpython.github.io/fake-jobs/) and save them to a CSV file.
+https://realpython.github.io/fake-jobs/
 
 ## Extracted Fields
 
